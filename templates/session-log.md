@@ -1,6 +1,8 @@
 # YYYY-MM-DD — 단계 N / 세션 SN
 
-복사 위치: `logs/YYYY-MM-DD-stageN-sN.md`
+복사 위치: `logs/YYYY-MM-DD-stageN-sN.md` (4단계 하위 단계는 `stage4-1-s3`처럼)
+
+환경: Steam Deck / distrobox `ros2-jazzy` (또는 Mac, Ubuntu PC)
 
 ## 한 것
 
